@@ -1,0 +1,10 @@
+numpy
+opencv-python
+pandas
+matplotlib
+tqdm
+pyarrow
+torch
+multiprocess
+requests
+xxhash
